@@ -15,6 +15,8 @@ All of my featured projects live inside my **[fullstack-portfolio](https://githu
 | **🌤️ Weather app** | Interactive weather dashboard displaying real-time conditions and forecasts. | HTML, CSS, JavaScript | [View Code](https://github.com/MarkMcGrew/fullstack-portfolio/tree/main/weather-app) • [Live Demo](https://markmcgrew.github.io/fullstack-portfolio/weather-app) |
 | **🏈 Sports tracker** | Dynamic sports tracker built for browsing team matchups and stats. | HTML, CSS, JavaScript | [View Code](https://github.com/MarkMcGrew/fullstack-portfolio/tree/main/sports-tracker) • [Live Demo](https://markmcgrew.github.io/fullstack-portfolio/sports-tracker) |
 
+| **🎰 Browser Slot Machine** | Interactive browser-based slot machine game built with vanilla JavaScript logic. | HTML, CSS, JavaScript | [View Code](https://github.com/MarkMcGrew/fullstack-portfolio/tree/main/slot-machine) • [Live Demo](https://markmcgrew.github.io/fullstack-portfolio/slot-machine) |
+
 ---
 
 ## 🛠️ Skills & Tools
