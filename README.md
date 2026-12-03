@@ -14,7 +14,6 @@ All of my featured projects live inside my **[fullstack-portfolio](https://githu
 | **🎓 GPA Tracker** | Full-stack academic grade calculator and course tracker with database persistence and local XAMPP setup instructions. | PHP, MySQL, HTML, CSS | [View Code](https://github.com/tree/main/gpa-tracker) |
 | **🌤️ Weather App** | Interactive weather dashboard displaying real-time conditions and forecasts. | HTML, CSS, JavaScript | [View Code](https://github.com/tree/main/weather-app) • [Live Demo](https://github.io) |
 | **🏈 Sports App** | Dynamic sports tracker built for browsing team matchups and stats. | HTML, CSS, JavaScript | [View Code](https://github.com/tree/main/sports-app) • [Live Demo](https://github.io) |
-| **🎰 Browser Slot Machine** | Interactive browser-based slot machine game built with vanilla JavaScript logic. | HTML, CSS, JavaScript | [View Code](https://github.com/tree/main/slot-machine) • [Live Demo](https://github.io) |
 
 ---
 
@@ -29,4 +28,3 @@ All of my featured projects live inside my **[fullstack-portfolio](https://githu
 ## 📫 Connect & Explore
 
 * **Main Portfolio Repository:** [://github.com](https://github.com)
-
