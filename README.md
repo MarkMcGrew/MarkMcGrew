@@ -10,7 +10,7 @@ All of my featured projects live inside my **[fullstack-portfolio](https://githu
 
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **🏥 EMS Health App** | Emergency medical profile system featuring QR code generation, encrypted PIN verification (`password_verify`), and a printable wallet card for first responders. | PHP, MySQL, HTML, CSS | [View Code](https://github.com/MarkMcGrew/fullstack-portfolio/tree/main/ems-health-app)|
+| **🏥 EMS Health App** | Emergency medical profile system featuring QR code generation, encrypted PIN verification (`password_verify`), and a printable wallet card for first responders. | PHP, MySQL, HTML, CSS | [View Code](https://github.com/MarkMcGrew/fullstack-portfolio/tree/main/ems-health-app)|• [Live Demo](https://markmcgrew.github.io/fullstack-portfolio/ems-health-app) 
 | **🎓 GPA Tracker** | Full-stack academic grade calculator and course tracker with database persistence and local XAMPP setup instructions. | PHP, MySQL, HTML, CSS | [View Code](https://github.com/MarkMcGrew/fullstack-portfolio/tree/main/gpa-tracker) |
 | **🌤️ Weather app** | Interactive weather dashboard displaying real-time conditions and forecasts. | HTML, CSS, JavaScript | [View Code](https://github.com/MarkMcGrew/fullstack-portfolio/tree/main/weather-app) • [Live Demo](https://markmcgrew.github.io/fullstack-portfolio/weather-app) |
 | **🏈 Sports tracker** | Dynamic sports tracker built for browsing team matchups and stats. | HTML, CSS, JavaScript | [View Code](https://github.com/MarkMcGrew/fullstack-portfolio/tree/main/sports-tracker) • [Live Demo](https://markmcgrew.github.io/fullstack-portfolio/sports-tracker) |
