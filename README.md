@@ -19,10 +19,11 @@ All of my featured projects live inside my **[fullstack-portfolio](https://githu
 ---
 
 ## 🛠️ Skills & Tools
-
-* **Frontend:** HTML5, CSS3, JavaScript
-* **Backend & Databases:** PHP, MySQL, SQLite, Python, Java
-* **Tools & Environments:** Git, GitHub, XAMPP, VS Code / Notepad++
+ • Frontend: HTML5, CSS3, JavaScript (ES6+), Responsive Web Design
+• Backend & Databases: PHP, MySQL, SQLite, Python, Java, Relational Database Design
+• Systems & Networking: Windows Server, Linux (Ubuntu), VirtualBox VMs, Active Directory, SMB/NTFS Permissions, PowerShell
+• Data & Analytics: Power BI, Tableau, SQL Reporting
+• Tools & Environments: Git, GitHub, XAMPP, VS Code / Notepad++
 
 ---
 
