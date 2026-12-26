@@ -29,5 +29,8 @@ All of my featured projects live inside my **[fullstack-portfolio](https://githu
 
 ## 📫 Connect & Explore
 
-* **Main Portfolio Repository:** [://github.com](https://github.com)
+### 📫 Connect & Explore
+* **Live Portfolio Hub:** [markmcgrew.github.io/fullstack-portfolio](https://github.io)
+* **Main Portfolio Repository:** [https://github.com](https://github.com)
+
 
